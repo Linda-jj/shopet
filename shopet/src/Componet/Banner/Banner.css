@@ -1,0 +1,12 @@
+.banner-box{
+    display: flex;
+    margin: 30px 15px;
+    background-color: rgb(180, 170, 170);
+    height: 50vh;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+.banner-box img{
+    width: 315px;
+}

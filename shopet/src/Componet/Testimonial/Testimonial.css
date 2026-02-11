@@ -1,0 +1,12 @@
+.testimonial{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    gap:20px;
+}
+.testimonial img{
+width: 100px;
+border-radius: 100%;
+}

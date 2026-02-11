@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  margin: 20px;
+  justify-content: space-around;
+  border: 1px solid rgb(231, 229, 229);
+  padding: 10px;
+margin: 0 10px;
+}
+.logo {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+}
+.logo p {
+  margin-right: 2px;
+}
+.navlinks a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 17px;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+}
+.navlinks a:hover{
+    color: rgb(235, 28, 131);
+    font-weight: 700;
+    font-size: 17px;
+    text-decoration: underline;
+}
+/* .navcart{
+  margin-left: 20px;
+} */

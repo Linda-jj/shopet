@@ -1,0 +1,60 @@
+.heroo{
+  position: relative;
+  overflow: hidden;
+  height: 550px;
+}
+.hero-swiper{
+  height: 100%;
+}
+.hero-box {
+  display: flex;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position:right;
+  padding: 20px;
+  margin-top: 50px;
+ justify-content: space-around;
+ background-size: cover;
+}
+.hero-slied{
+align-items: center;
+display: flex;
+}
+
+.hero-text span{
+  color: rgb(235, 28, 131);
+  font-size: 50px;
+  font-weight: bold;
+}
+.hero-text h1{
+  font-size: 50px;
+  color: rgb(122, 243, 122);
+}
+.hero-text p{
+  color: gray;
+  font-size: 16px;
+}
+ .hero-btn{
+  background-color:  rgb(235, 28, 131);
+  color:white;
+  padding: 15px;
+  font-size: 16px;
+  margin-top: 20px;
+  border-radius: 5px;
+
+ }
+.hero-btn:hover{
+box-shadow: 0 0 10px  rgb(122, 243, 122);
+}
+.heroo .swiper-pagination{
+  bottom: 20px !important;
+}
+.heroo .swiper-pagination-bullet{
+  background: white;
+  opacity: 0.6;
+  width: 10px;
+  height: 10px;
+}
+.heroo .swiper-pagination-bullet-active{
+  background:  rgb(235, 28, 131);
+}

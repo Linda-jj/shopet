@@ -1,0 +1,37 @@
+.fooler-continer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.footer-box{
+    display: flex;
+    gap: 60px;
+    background-color: rgb(238, 231, 231);
+    width: 100%;
+
+}
+.footer-manu a{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: black;
+    align-items: center;
+    justify-content: center;
+}
+.footer-new input{
+    padding: 15px 25px;
+    font-size: 14px;
+}
+.footer-box2{
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    align-self:center;
+
+
+}
